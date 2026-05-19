@@ -31,7 +31,7 @@ including:
 
 ---
 
-## ore Concepts Used
+## Core Concepts Used
 
 ### 1. State Representation
 
